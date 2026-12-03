@@ -1,17 +1,22 @@
 #include<stdio.h>
 int main(){
-    //Write a program to write revese triangle pattern
-  int num;
-  scanf("%d",&num) ;
- for( int i =0;i<=3;i++)
- {
-    for( int j =0;j<=(num-i);j++){
-        printf("*");
-    }
-    for (int k=1;k<=1;k++)
+    int i,j;
+    for(i=1;i<=5;i++)
     {
-       printf("*"); 
+        for(j=1;j<=5-i;j++)
+        {
+            printf(" ");
+        }
+
+            for(j=i;j>=1;j--)
+            {
+            printf("%d",j);
+            }
+            for(j=2;j<=i;j++)
+            {
+             printf("%d",j);
+
+        }
+        printf("\n");
     }
-    printf("\n");
- }
- }
+}
