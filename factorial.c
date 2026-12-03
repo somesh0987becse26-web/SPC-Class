@@ -1,10 +1,14 @@
 #include<stdio.h>
-int main(){
-    int f,i,n,o;
-    scanf("%d",&n);
-    for(i=1;i<=n;i++)
-    {
-        f=f*i;
+int factorial(int n)
+{
+    int res=1;
+    for(int i=1;i<=n;i++){
+        res=res*i;
     }
-    printf("%d",f);
 }
+    int main()
+    {
+      int num;
+      scanf("%d",&num);
+      printf("%d",factorial(num));
+    }
